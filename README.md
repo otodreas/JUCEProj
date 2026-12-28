@@ -1,8 +1,10 @@
-## Development
+# JUCE Project
 
-To build the project with CMake and open as an Xcode project, run
+## Build
 
 ```sh
 cmake -B build -G Xcode
-open build/*.xcodeproj
+open build/*.xcodeproj  # open in Xcode
 ```
+
+In Xcode, run "AudioPluginExample_AU" and open Logic, find the plugin under "yourcompany"
